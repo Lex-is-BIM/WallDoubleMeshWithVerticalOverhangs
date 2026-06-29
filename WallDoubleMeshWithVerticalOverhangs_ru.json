@@ -1,0 +1,190 @@
+{
+  "metadata": {
+    "defaultName": "Двойная арматурная сетка стены с вертикальными выпусками",
+    "description": "Двойная сетка + С-образные фиксаторы + выпуски",
+    "version": "1.0.0",
+    "author": "Renga Software"
+  },
+  "styleParameters": [
+    {
+      "name": "ClearCover",
+      "text": "Защитный слой",
+      "params": [
+        {
+          "name": "ClearCoverInner",
+          "text": "Внутренний",
+          "type": "Length",
+          "default": 20,
+          "min": 0,
+          "max": 100
+        },
+        {
+          "name": "ClearCoverOuter",
+          "text": "Наружный",
+          "type": "Length",
+          "default": 20,
+          "min": 0,
+          "max": 100
+        },
+        {
+          "name": "ClearCoverLeft",
+          "text": "Левый",
+          "type": "Length",
+          "default": 20,
+          "min": 0,
+          "max": 100
+        },
+        {
+          "name": "ClearCoverRight",
+          "text": "Правый",
+          "type": "Length",
+          "default": 20,
+          "min": 0,
+          "max": 100
+        },
+        {
+          "name": "ClearCoverTop",
+          "text": "Верхний",
+          "type": "Length",
+          "default": 20,
+          "min": 0,
+          "max": 100
+        },
+        {
+          "name": "ClearCoverBottom",
+          "text": "Нижний",
+          "type": "Length",
+          "default": 20,
+          "min": 0,
+          "max": 100
+        },
+        {
+          "name": "ClearCoverOpenings",
+          "text": "Для проёмов (окон и дверей)",
+          "type": "Length",
+          "default": 25,
+          "min": 0,
+          "max": 100
+        }
+      ]
+    },
+    {
+      "name": "LongitudinalRebar",
+      "text": "Продольная арматура",
+      "params": [
+        {
+          "name": "RebarStyleId",
+          "text": "Стиль арматуры",
+          "type": "Id",
+          "entityTypeId": "608edb78-96f3-40a6-a0ec-71000105581b"
+        },
+        {
+          "name": "Step",
+          "text": "Шаг",
+          "type": "Length",
+          "default": 300,
+          "min": 50,
+          "max": 500
+        }
+      ]
+    },
+    {
+      "name": "TransverseRebar",
+      "text": "Поперечная арматура",
+      "params": [
+        {
+          "name": "RebarStyleId",
+          "text": "Стиль арматуры",
+          "type": "Id",
+          "entityTypeId": "608edb78-96f3-40a6-a0ec-71000105581b"
+        },
+        {
+          "name": "Step",
+          "text": "Шаг",
+          "type": "Length",
+          "default": 300,
+          "min": 50,
+          "max": 500
+        }
+      ]
+    },
+    {
+      "name": "Overhang",
+      "text": "Вертикальные выпуски",
+      "params": [
+        {
+          "name": "UseHook",
+          "text": "Использовать крюк",
+          "type": "Boolean",
+          "default": true
+        },
+        {
+          "name": "TopOverhang1",
+          "text": "Верхний выпуск 1",
+          "type": "Length",
+          "default": 300,
+          "min": 0,
+          "max": 1000
+        },
+        {
+          "name": "TopOverhang2",
+          "text": "Верхний выпуск 2",
+          "type": "Length",
+          "default": 600,
+          "min": 0,
+          "max": 1000
+        },
+        {
+          "name": "HookLength",
+          "text": "Длина крюка",
+          "type": "Length",
+          "default": 150,
+          "min": 0,
+          "max": 500
+        }
+      ]
+    },
+    {
+      "name": "CShapedFixator",
+      "text": "С-образный фиксатор",
+      "params": [
+        {
+          "name": "RebarStyleId",
+          "text": "Стиль арматуры фиксатора",
+          "type": "Id",
+          "entityTypeId": "608edb78-96f3-40a6-a0ec-71000105581b"
+        },
+        {
+          "name": "LegLength",
+          "text": "Длина ножки",
+          "type": "Length",
+          "default": 15,
+          "min": 0,
+          "max": 100
+        },
+        {
+          "name": "HorizontalStep",
+          "text": "Шаг по горизонтали",
+          "type": "Integer",
+          "default": 2,
+          "min": 1,
+          "max": 10
+        },
+        {
+          "name": "VerticalStep",
+          "text": "Шаг по вертикали",
+          "type": "Integer",
+          "default": 2,
+          "min": 1,
+          "max": 10
+        },
+        {
+          "name": "UseChessOrder",
+          "text": "Шахматный порядок",
+          "type": "Boolean",
+          "default": false
+        }
+      ]
+    }
+  ]
+}
